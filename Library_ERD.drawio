@@ -1,0 +1,163 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="library-er" name="Library ER">
+    <mxGraphModel dx="2438" dy="1353" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Roles" parent="1" style="swimlane;horizontal=1;startSize=30;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;whiteSpace=wrap;html=1;swimlaneFillColor=#ffffff;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;spacing=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Roles" vertex="1">
+          <mxGeometry height="82" width="220" x="70" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Roles_row1" parent="Roles" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="RoleID INT (PK)" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Roles_row2" parent="Roles" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="RoleName NVARCHAR(50)" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="Users" parent="1" style="swimlane;horizontal=1;startSize=30;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;whiteSpace=wrap;html=1;swimlaneFillColor=#ffffff;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;spacing=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Users" vertex="1">
+          <mxGeometry height="238" width="280" x="430" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Users_row1" parent="Users" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="UserID INT (PK)" vertex="1">
+          <mxGeometry height="26" width="280" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Users_row2" parent="Users" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="FullName NVARCHAR(200)" vertex="1">
+          <mxGeometry height="26" width="280" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="Users_row3" parent="Users" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Email NVARCHAR(200)" vertex="1">
+          <mxGeometry height="26" width="280" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Users_row4" parent="Users" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Phone NVARCHAR(30)" vertex="1">
+          <mxGeometry height="26" width="280" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="Users_row5" parent="Users" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="PasswordHash NVARCHAR(255)" vertex="1">
+          <mxGeometry height="26" width="280" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="Users_row6" parent="Users" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="RoleID INT (FK)" vertex="1">
+          <mxGeometry height="26" width="280" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Users_row7" parent="Users" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="CreatedAt DATETIME2" vertex="1">
+          <mxGeometry height="26" width="280" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="Users_row8" parent="Users" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="IsActive BIT" vertex="1">
+          <mxGeometry height="26" width="280" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="Loans" parent="1" style="swimlane;horizontal=1;startSize=30;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;whiteSpace=wrap;html=1;swimlaneFillColor=#ffffff;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;spacing=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Loans" vertex="1">
+          <mxGeometry height="238" width="260" x="900" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Loans_row1" parent="Loans" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="LoanID INT (PK)" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Loans_row2" parent="Loans" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="BookID INT (FK)" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="Loans_row3" parent="Loans" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="ReaderID INT (FK)" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Loans_row4" parent="Loans" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="LibrarianID INT (FK)" vertex="1">
+          <mxGeometry height="26" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="Loans_row5" parent="Loans" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="LoanDate DATE" vertex="1">
+          <mxGeometry height="26" width="260" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="Loans_row6" parent="Loans" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="DueDate DATE" vertex="1">
+          <mxGeometry height="26" width="260" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Loans_row7" parent="Loans" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="ReturnDate DATE" vertex="1">
+          <mxGeometry height="26" width="260" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="Loans_row8" parent="Loans" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="LoanStatus NVARCHAR(30)" vertex="1">
+          <mxGeometry height="26" width="260" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="Books" parent="1" style="swimlane;horizontal=1;startSize=30;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;whiteSpace=wrap;html=1;swimlaneFillColor=#ffffff;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;spacing=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Books" vertex="1">
+          <mxGeometry height="212" width="260" x="900" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="Books_row1" parent="Books" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="BookID INT (PK)" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Books_row2" parent="Books" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Title NVARCHAR(200)" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="Books_row3" parent="Books" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="PublishYear INT" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Books_row4" parent="Books" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="ISBN NVARCHAR(20)" vertex="1">
+          <mxGeometry height="26" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="Books_row5" parent="Books" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Copies INT" vertex="1">
+          <mxGeometry height="26" width="260" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="Books_row6" parent="Books" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="GenreID INT (FK)" vertex="1">
+          <mxGeometry height="26" width="260" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Books_row7" parent="Books" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="PublisherID INT (FK)" vertex="1">
+          <mxGeometry height="26" width="260" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="Genres" parent="1" style="swimlane;horizontal=1;startSize=30;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;whiteSpace=wrap;html=1;swimlaneFillColor=#ffffff;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;spacing=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Genres" vertex="1">
+          <mxGeometry height="108" width="220" x="480" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="Genres_row1" parent="Genres" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="GenreID INT (PK)" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Genres_row2" parent="Genres" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="GenreName NVARCHAR(100)" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="Genres_row3" parent="Genres" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Description NVARCHAR(500)" vertex="1">
+          <mxGeometry height="26" width="220" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Publishers" parent="1" style="swimlane;horizontal=1;startSize=30;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;whiteSpace=wrap;html=1;swimlaneFillColor=#ffffff;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;spacing=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Publishers" vertex="1">
+          <mxGeometry height="108" width="220" x="480" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="Publishers_row1" parent="Publishers" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="PublisherID INT (PK)" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Publishers_row2" parent="Publishers" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="PublisherName NVARCHAR(150)" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="Publishers_row3" parent="Publishers" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="City NVARCHAR(100)" vertex="1">
+          <mxGeometry height="26" width="220" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="BookAuthors" parent="1" style="swimlane;horizontal=1;startSize=30;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;whiteSpace=wrap;html=1;swimlaneFillColor=#ffffff;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;spacing=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="BookAuthors" vertex="1">
+          <mxGeometry height="82" width="220" x="1300" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="BookAuthors_row1" parent="BookAuthors" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="BookID INT (PK, FK)" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="BookAuthors_row2" parent="BookAuthors" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="AuthorID INT (PK, FK)" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="Authors" parent="1" style="swimlane;horizontal=1;startSize=30;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;whiteSpace=wrap;html=1;swimlaneFillColor=#ffffff;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;spacing=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="Authors" vertex="1">
+          <mxGeometry height="82" width="220" x="1300" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="Authors_row1" parent="Authors" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="AuthorID INT (PK)" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Authors_row2" parent="Authors" style="text;align=left;verticalAlign=middle;spacingLeft=7;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;rounded=0;shadow=0;" value="FullName NVARCHAR(200)" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="rel1" edge="1" parent="1" source="Roles" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmandOne;endArrow=ERmany;" target="Users" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel2" edge="1" parent="1" source="Genres" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmandOne;endArrow=ERmany;" target="Books" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel3" edge="1" parent="1" source="Publishers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmandOne;endArrow=ERmany;" target="Books" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel4" edge="1" parent="1" source="Books" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmandOne;endArrow=ERmany;" target="BookAuthors" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel5" edge="1" parent="1" source="Authors" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmandOne;endArrow=ERmany;" target="BookAuthors" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel6" edge="1" parent="1" source="Books" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmandOne;endArrow=ERmany;" target="Loans" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel7" edge="1" parent="1" source="Users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmandOne;endArrow=ERmany;" target="Loans" value="ReaderID">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel8" edge="1" parent="1" source="Users" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmandOne;endArrow=ERmany;" target="Loans" value="LibrarianID">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
